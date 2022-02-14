@@ -17,6 +17,6 @@ De doelgroep waar ik me op ga focussen zijn fotografen.
 * Foto's gemaakt door de ander kunnen zien bij matchen
 
 # Concept
-Ik ga een matching applicatie maken voor fotografen. De feauture die ik wil maken legt de focus op het filter systeem/profiel. De gebruiker moet zijn stijlen aangeven kunnen op zijn profiel en na het aangeven van de stijlen voorbeeld foto's kunnen uploaden die bij die stijl passen.   
+Ik ga een matching applicatie maken voor fotografen. De feauture die ik wil maken legt de focus op het filter systeem/profiel. De gebruiker moet zijn stijlen aangeven kunnen op zijn profiel en na het aangeven van de stijlen  foto's kunnen uploaden die bij die stijl passen.   
 
 # Wireframes
