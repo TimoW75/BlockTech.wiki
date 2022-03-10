@@ -1,0 +1,25 @@
+## Concept
+* [Ideas & Concept](https://github.com/TimoW75/BlockTech/wiki/Concept)
+* [Job Stories](https://github.com/TimoW75/BlockTech/wiki/Job-Stories)
+* [Requirements](https://github.com/TimoW75/BlockTech/wiki/Requirements)
+* [Interface]()
+* [Design & Styling]()
+
+## Configuration
+* [Version Control]())
+* [Text Editor](https://github.com/TimoW75/BlockTech/wiki/TextEditor)
+* [Command Line](https://github.com/TimoW75/BlockTech/wiki/Commandline)
+* [Coding standards]()
+* [Linters](https://github.com/TimoW75/BlockTech/wiki/Linters)
+* [Deployment](t)
+## Server-side
+* [Templating engine](https://github.com/TimoW75/BlockTech/wiki/Templating)
+* [Database structure](https://github.com/TimoW75/BlockTech/wiki/Database)
+## Client-side
+* [JavaScript concepts]()
+* [Component]()
+
+## Meta 
+* [Feedback]()
+* [Progress]()
+* [Resources](https://github.com/daniquemois/sturdy-broccoli/wiki/Resources)
