@@ -6,7 +6,7 @@
 * [Design & Styling]()
 
 ## Configuration
-* [Version Control]())
+* [Version Control]()
 * [Text Editor](https://github.com/TimoW75/BlockTech/wiki/TextEditor)
 * [Command Line](https://github.com/TimoW75/BlockTech/wiki/Commandline)
 * [Coding standards]()
