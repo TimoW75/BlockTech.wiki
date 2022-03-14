@@ -14,7 +14,7 @@ Ik heb ook thema's en icons toegeveogd aan VSCode. Ik heb een thema gedownload d
 
 Het thema dat ik gebruik is Atom One Dark. Ik heb voor een dark thema gekozen omdat dit minder zwaar is op de ogen. Vervolgens heb ik voor Atome One Dark gekozen omdat de kleuren voor de syntax mij aanstaan. Ik vind het met dit thema makkelijk om te zien welke dingen bij elkaar horen en waar ik eventueel spelfouten heb gemaakt. 
 
-<img width="100%" alt="Color Theme" src="../static/images/colortheme.png">
+<img width="100%" alt="Color Theme" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/colortheme.png">
 
 
 # Icon Theme
