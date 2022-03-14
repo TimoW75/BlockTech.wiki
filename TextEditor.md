@@ -36,5 +36,5 @@ Om Mijn Mappen structuur duidelijk te maken ben ik ook op zoek gegaan naar een I
 Om mijn mappen structuur duidelijk te maken heb ik gekozen voor het Material Icon Theme. Dit thema heb ik gekozen omdat ik met dit thema veel informatie kregg van de iconen. Deze iconen zijn makkelijk te begrijpen en geven goed weer wat voor bestanden er in het mapje staan.
 
 Voorbeeld icon theme
-<img width="100%" alt="Color Theme" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/icon1.png">
-<img width="100%" alt="Color Theme" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/icon2.png">
+<img width="50%" alt="Color Theme" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/icon1.png">
+<img width="50%" alt="Color Theme" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/icon2.png">
