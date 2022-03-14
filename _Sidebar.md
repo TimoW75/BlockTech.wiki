@@ -12,7 +12,7 @@
 * [Coding standards]()
 * [Linters](https://github.com/TimoW75/BlockTech/wiki/Linters)
 * [Deployment](https://github.com/TimoW75/BlockTech/wiki/Deployment)
-)
+
 ## Server-side
 * [Templating engine](https://github.com/TimoW75/BlockTech/wiki/Templating)
 * [Database structure](https://github.com/TimoW75/BlockTech/wiki/Database)
