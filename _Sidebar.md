@@ -16,9 +16,12 @@
 ## Server-side
 * [Templating engine](https://github.com/TimoW75/BlockTech/wiki/Templating)
 * [Database structure](https://github.com/TimoW75/BlockTech/wiki/Database)
+
 ## Client-side
 * [JavaScript concepts]()
 * [Component]()
+* [Progessive Enhancement](https://github.com/TimoW75/BlockTech/wiki/PE)
+
 
 ## Meta 
 * [Feedback]()
