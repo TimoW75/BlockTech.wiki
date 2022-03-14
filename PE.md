@@ -15,6 +15,8 @@ What will happen if JavaScript is disabled? Will it degrade gracefully to HTML &
 
 
 "Please select 1 or more styles" classlist message voorbeeld:
+
+
 <img width="50%" alt="textMessage" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/pe.png">
 
 
