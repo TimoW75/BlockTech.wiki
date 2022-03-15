@@ -21,9 +21,8 @@
 * [Database structuur](https://github.com/TimoW75/BlockTech/wiki/Database)
 
 ## Client-side
-* [JavaScript concepts]()
-* [Component]()
 * [Progessive Enhancement](https://github.com/TimoW75/BlockTech/wiki/PE)
+* [Web API's](https://github.com/TimoW75/BlockTech/wiki/API)
 
 
 ## Meta 
