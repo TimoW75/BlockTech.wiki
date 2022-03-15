@@ -3,11 +3,10 @@ Welcom in mijn wiki van mijn blok tech process. In deze wiki loop ik door mijn p
 
 
 
-Bekijk ook het Logoboek voor informatie per week en wat ik elke week heb gedaan!
-[Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek).
+Bekijk ook het [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek). voor informatie per week en wat ik elke week heb gedaan!
 
 
-# Inhoud
+
 ## Concept
 * [Concept](https://github.com/TimoW75/BlockTech/wiki/Concept)
 * [Doelgroep](https://github.com/TimoW75/BlockTech/wiki/Concept)
@@ -31,12 +30,11 @@ Bekijk ook het Logoboek voor informatie per week en wat ik elke week heb gedaan!
 * [Database structuur](https://github.com/TimoW75/BlockTech/wiki/Database)
 
 ## Client-side
-* [JavaScript concepts]()
-* [Component]()
 * [Progessive Enhancement](https://github.com/TimoW75/BlockTech/wiki/PE)
+* [Web API's](https://github.com/TimoW75/BlockTech/wiki/API)
 
 
 ## Meta 
 <!-- * [Feedback]() -->
-* [Logboek]()
+* [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek).
 * [Bronnen](https://github.com/TimoW75/BlockTech/wiki/Recources)

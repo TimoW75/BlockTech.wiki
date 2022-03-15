@@ -8,3 +8,5 @@ Gebruikte bronnen:
 * https://codepen.io/soufiane-khalfaoui-hassani/pen/LYpPWda
 * https://dev.to/gbudjeakp/how-to-connect-your-client-side-to-your-server-side-using-node-and-express-2i71
 * https://stackoverflow.com/questions/16882938/how-to-check-if-that-data-already-exist-in-the-database-during-update-mongoose
+* https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+* https://gist.github.com/rxaviers/7360908
