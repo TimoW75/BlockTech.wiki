@@ -20,6 +20,8 @@
 ## Server-side
 * [Templating engine](https://github.com/TimoW75/BlockTech/wiki/Templating)
 * [Database structuur](https://github.com/TimoW75/BlockTech/wiki/Database)
+* [Technical Documentation](https://github.com/TimoW75/BlockTech/wiki/techdoc)
+
 
 ## Client-side
 * [Progessive Enhancement](https://github.com/TimoW75/BlockTech/wiki/PE)

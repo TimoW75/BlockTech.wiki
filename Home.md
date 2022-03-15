@@ -28,6 +28,8 @@ Bekijk ook het [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek). voo
 ## Server-side
 * [Templating engine](https://github.com/TimoW75/BlockTech/wiki/Templating)
 * [Database structuur](https://github.com/TimoW75/BlockTech/wiki/Database)
+* [Technical Documentation](https://github.com/TimoW75/BlockTech/wiki/techdoc)
+
 
 ## Client-side
 * [Progessive Enhancement](https://github.com/TimoW75/BlockTech/wiki/PE)
@@ -36,5 +38,5 @@ Bekijk ook het [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek). voo
 
 ## Meta 
 <!-- * [Feedback]() -->
-* [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek).
+* [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek)
 * [Bronnen](https://github.com/TimoW75/BlockTech/wiki/Recources)
