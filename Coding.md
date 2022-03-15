@@ -31,7 +31,7 @@ module.exports = UploadModelAstro = mongoose.model('imgAstro', uploadSchema)
 module.exports = UploadModelPet = mongoose.model('imgPet', uploadSchema)
 ````
 
-Ook heb ik ervoor gezorgd dat mijn server.js bestand zo overzichtelijk mogelijk is. Dit heb ik gedaan door lange functions in een apart js bestand te zetten in de map controller. Zo zorg ik ervoor dat mijn server.js zo overzichtelijk mogelijk is. Hieronder staat een voorbeeld van een stukje code uit mijn server.js. Bij alle 4 wordt er een  functie aangeroepen uit een apart bestand. Zo blijft de code voor mij overzichtelijk en als er dan ergens een fout zit dan kan ik makkelijk de functie terugvinden.
+Ook heb ik ervoor gezorgd dat mijn server.js bestand zo overzichtelijk mogelijk is. Dit heb ik gedaan door lange functions in een apart js bestand te zetten in de map controller. Zo zorg ik ervoor dat mijn server.js zo overzichtelijk mogelijk is. Hieronder staat een voorbeeld van een stukje code uit mijn server.js. Bij alle 4 wordt er een functie aangeroepen uit een apart bestand. Zo blijft de code voor mij overzichtelijk en als er dan ergens een fout zit dan kan ik makkelijk de functie terugvinden.
 ```` javascript
 app.get('/aerial', controller.homeAerial)
 
@@ -41,3 +41,5 @@ app.get('/pet', controller.homePet)
 
 app.post('/pet', store.array('imagesPet', 4), controller.uploadsPet);
 ````
+
+Hetzelfde heb ik gedaan met mijn css. Ik maak gebruik van de build tool SCSS en ik voor elke pagina een apart scss bestand aangemaakt zodat ik makkelijk de styling kan terugvinden die bij de pagina hoort. Wel heb ik een bestaand genaamd algemeen.scss . Hierin staat de algemene styling zoals variable en grid layout.
