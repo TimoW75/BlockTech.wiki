@@ -2,6 +2,7 @@
 
 # Week 1
 
+
 ## Project tech
 * Ik heb deze week een concept bedacht en onderzoek gedaan naar de doelgroep
 * 5 Job stories gemaakt
@@ -48,6 +49,7 @@ Boilerplate
 
 * Installeren van een package met `npm install (package)`.
 
+
 ## Front-end
 * Lezen over Progressive Enhancement.
 * Uitleg en lezen over JavaScritp ES6.
@@ -55,6 +57,7 @@ Boilerplate
 * Nadenken over progressive enhancement in eigen feauture. Voor meer informatie kijk onder [Progressive Enhancement](https://github.com/TimoW75/BlockTech/wiki/PE).
 
 # Week 2
+
 
 ## Project tech
 * Leren over markdown en een structuur gemaakt voor mijn readme.
@@ -103,6 +106,7 @@ Als package had ik ervoor gekozen om match-sorter te installeren. Deze package h
 
 # Week 3
 
+
 ## Project tech
 * Deze week heb ik mijn scherm design afgemaakt in Handlebars samen met de css in scss.
 * Geleert over linters en formatters 
@@ -122,14 +126,11 @@ Ook hebben we geleerd over linters en formatters. Ik heb van beide 1 geïnstalle
 Deze week hebben we uitleg gehad over body-pasrser en multer. We hebben een test formulier gemaakt met de app.post methode en data uit een formulier opgehaald. 
 
 
-
-
-
-
 ## Front-end
 * Opdracht Progressive Enhancement gemaakt in codepen.
 * Uitleg over hoisting en scope.
 * Zelfstandig gewerkt aan html/scss/js voor de feauture.
+
 
 # Week 4
 
@@ -143,7 +144,7 @@ Deze week heb ik onderzoek gedaan naar verschillende thema's en icon packs voor 
 Ook hebben we onderzoek gedaan naar wat een deployment service is en verschillende services bekeken. De onderzoek staat onder [deployment](https://github.com/TimoW75/BlockTech/wiki/Deployment).
 
 ## Back-end
-* Opdracht dat versturen, update en ophalen van de database naar de templating engine.
+* Opdracht data versturen, update en ophalen van de database naar de templating engine.
 
 Ik heb deze week na de les zelf meer onderzoek gedaan naar het toevoegen van plaatjes in de database. Ik ben er achtergekomen dat dit kan met behulp van Multer. De code hieronder slaat een plaatje lokaal op in de map upload. 
 ````javascript
@@ -207,7 +208,27 @@ Vervolgens heb ik met behulp van een uitleg video een functie geschreven die het
             res.json(err)
         })
 ````
+Vervolgens heb ik met behulp van de each funtie van handlebars deze data uit de database gehaald en op de pagina verwerkt op de manier die hieronder staat.
+```` hbs
+<section class="imgGrid">
+        {{#each imgAstro}}
+            {{#each this}}
+                {{#if imageBase64}}
+                <section class="uploadImgGrid">
+                     <img src='data:{{contentType}};base64,{{imageBase64}}' alt="UploadedImage" class="uploadedImage">
+                </section>
+                {{/if}}
+            {{/each}}
+        {{/each}}
+    </section>
+````
+
+
 ## Front-end
+* Uitleg over callback funties.
+* Uitleg over promises en fetch.
+* Uitleg over Async/Await.
+
 
 
 # Week 5
