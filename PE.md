@@ -1,4 +1,6 @@
 # Progressive Enhancement
+Wat is Progressive Enhancement?
+Progessive enhacements zorgt ervoor dat de gebruikerservaring worden verhoogd. Door gebruikt te maken van client side javascript probeer je de ervaring van de gebruiker te verbeteren. Deze javascript staat los van de app/website en de app/website functioneert ook nog zonder javascript.
 
 What will be done server-side, what will be done client-side?
 

@@ -12,10 +12,48 @@
 
 
 ## Back-end
+* Package.json aangemaakt.
+* Index.js aangemaakt.
+* Npm geïnstalleerd.
+* Nodeman geïnstalleerd.
+* Run script gemaakt voor de server.
+* Server werkend gekregen.
+* .gitignore aangemaakt.
+* Packages gezocht die helpen bij mijn feature.
+* Boilerplate geïnstalleerd.
 
+Boilerplate
+* installeren van npm via de terminal
+* Node installeren
+* `npm init` maakt package.json. Standaard boilerplate hieronder.
+````json
+  "name": "my_package",
+  "description": "",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monatheoctocat/my_package.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/monatheoctocat/my_package/issues"
+  },
+  "homepage": "https://github.com/monatheoctocat/my_package"
+}
+````
+
+* Installeren van een package met `npm install (package)`.
 
 ## Front-end
-
+* Lezen over Progressive Enhancement.
+* Uitleg en lezen over JavaScritp ES6.
+* Oefen opdracht van ES5 to ES6.
+* Nadenken over progressive enhancement in eigen feauture. Voor meer informatie kijk onder [Progressive Enhancement](https://github.com/TimoW75/BlockTech/wiki/PE).
 
 # Week 2
 
@@ -91,10 +129,6 @@ Ook hebben we onderzoek gedaan naar wat een deployment service is en verschillen
 
 # Week 5
 
+
 ## Project tech
-
-
-## Back-end
-
-
-## Front-end
+Deze week zijn alle inlever momenten dus was de les gefocust op feedback sessies en eventueel vragen stellen. Ik heb feedback gekregen op mijn wiki aangezien mijn feature af was. 
