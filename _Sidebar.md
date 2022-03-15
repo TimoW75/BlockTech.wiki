@@ -7,7 +7,7 @@
 
 
 ## Configuration
-* [Version Control](https://github.com/TimoW75/BlockTech/wiki/git)
+* [Version Control & Git](https://github.com/TimoW75/BlockTech/wiki/git)
 * [Text Editor](https://github.com/TimoW75/BlockTech/wiki/TextEditor)
 * [Command Line](https://github.com/TimoW75/BlockTech/wiki/Commandline)
 * [Coding standards](https://github.com/TimoW75/BlockTech/wiki/Coding)
