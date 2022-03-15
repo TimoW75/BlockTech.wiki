@@ -10,8 +10,9 @@
 * [Version Control](https://github.com/TimoW75/BlockTech/wiki/git)
 * [Text Editor](https://github.com/TimoW75/BlockTech/wiki/TextEditor)
 * [Command Line](https://github.com/TimoW75/BlockTech/wiki/Commandline)
-* [Coding standards]()
+* [Coding standards](https://github.com/TimoW75/BlockTech/wiki/Coding)
 * [Linters](https://github.com/TimoW75/BlockTech/wiki/Linters)
+* [Build Tool](https://github.com/TimoW75/BlockTech/wiki/Buildtool)
 * [Deployment](https://github.com/TimoW75/BlockTech/wiki/Deployment)
 
 ## Server-side
