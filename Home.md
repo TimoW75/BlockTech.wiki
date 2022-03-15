@@ -7,6 +7,9 @@ Bekijk ook het [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek). voo
 
 Bekijk het [technical documentation ](https://github.com/TimoW75/BlockTech/wiki/techdoc) document voor uitleg over de code!
 
+```diff
+- Aangezien ik tegen problemen aanliep op Heroku heb ik al mijn dev-dependencies moeten verwijderen en deze onder de dependencies neer moeten zetten. Ik weet dus wel dat packages zoals node-sass, nodeman, eslint en dotenv onder de dev-dependencies horen, maar voor een of andere reden werkte de app bij mij niet op Heroku als deze packages onder de dev-dependencies stonden...
+```
 ## Concept
 * [Concept](https://github.com/TimoW75/BlockTech/wiki/Concept)
 * [Doelgroep](https://github.com/TimoW75/BlockTech/wiki/Doelgroep)
