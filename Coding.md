@@ -10,7 +10,7 @@ Als eerste heb ik gekeken naar variables. Om ervoor te zorgen dat variables voor
 * Alle variable moeten dezelfde soort layout hebben. In dit geval gebruik ik Camlecase.
 
 Een voorbeld vanuit mijn code staat hieronder
-````bash
+````javascript
 const uploadSchema = new mongoose.Schema({
     filename:{
         type: String,
@@ -32,7 +32,7 @@ module.exports = UploadModelPet = mongoose.model('imgPet', uploadSchema)
 ````
 
 Ook heb ik ervoor gezorgd dat mijn server.js bestand zo overzichtelijk mogelijk is. Dit heb ik gedaan door lange functions in een apart js bestand te zetten in de map controller. Zo zorg ik ervoor dat mijn server.js zo overzichtelijk mogelijk is. Hieronder staat een voorbeeld van een stukje code uit mijn server.js. Bij alle 4 wordt er een  functie aangeroepen uit een apart bestand. Zo blijft de code voor mij overzichtelijk en als er dan ergens een fout zit dan kan ik makkelijk de functie terugvinden.
-```` bash
+```` javascript
 app.get('/aerial', controller.homeAerial)
 
 app.post('/aerial', store.array('imagesAerial', 4), controller.uploadsAerial)

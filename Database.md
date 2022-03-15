@@ -24,7 +24,7 @@ Maak vervolgens in de .env file een variable genaamd `CONNECTION_STRING= (JOUW S
 
 Stap 4:
 Om vervolgens met mongoose een connectie te maken naar de database gebruiken we dit script:
-````bash
+````javascript
 const mongoose = require('mongoose');
 const connectDB = () => {
     try{
@@ -44,7 +44,7 @@ module.exports = connectDB;
 
 Stap 5:
 Om vervolgens data naar de database te versturen moeten we eerst een schema en model aanmaken. Een voorbeeld hiervan staat hieronder.
-````bash
+````javascript
 const styleSchema = new mongoose.Schema({ 
     style: String,  
     name: String,
@@ -53,7 +53,7 @@ const styleSchema = new mongoose.Schema({
 const styleModel = mongoose.model('styles', styleSchema)
 ````
 Om vervolgens een nieuw object toe te voegen aan de database moeten we een niewe item aanmaken. Dit kan met behulp van de onderstaande code.
-````bash
+````javascript
 const urban = new styleModel({ style: 'urban' , name: 'Urban Photography'});
 urban.save();
 ````

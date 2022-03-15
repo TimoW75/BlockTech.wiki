@@ -10,7 +10,7 @@ Om Handlebars te instaleren gebruik je
 
 Stap 2:
 Vervolgens moet je in de server aangeven dat je handlebars gebruikt als de view engine.
-```bash
+```javascript
 app.use('/static',express.static('static'))
 app.set('view engine', 'hbs');
 app.set('views', 'view');
@@ -20,7 +20,7 @@ Vervolgens maak je een view bestand aan. Je maakt een file aan met de extentie .
 
 Stap 4:
 Het onderstaande stuk code moet in je server.js bestand staan. Hiermee geeft je aan dat als er naar de pagina style wordt genavigeerd de server de filter.hbs view renderd.
-```bash
+```javascript
 app.get('/style', (req, res) => { 
     res.render('filter.hbs')
     res.status(200)
@@ -30,7 +30,7 @@ app.get('/style', (req, res) => {
 Stap 5:
 Om dan dynamische data te gebruiken in de html code maak je gebruik van dubbele brackets `{{}}`. Een voorbeeld hiervan kan hieronder worden gevonden.
 
-```bash
+```HTML
 {{#each styleList}}
      <a href="{{style}}">
          <section class="{{style}}">
