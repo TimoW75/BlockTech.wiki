@@ -3,6 +3,7 @@
 * [Doelgroep](https://github.com/TimoW75/BlockTech/wiki/Concept)
 * [Job Stories](https://github.com/TimoW75/BlockTech/wiki/Job-Stories)
 * [Requirement List](https://github.com/TimoW75/BlockTech/wiki/Requirements)
+* [Wireflow](https://github.com/TimoW75/BlockTech/wiki/Wireframes)
 * [Interface](https://github.com/TimoW75/BlockTech/wiki/Interface)
 * [Design & Styling](https://github.com/TimoW75/BlockTech/wiki/Design)
 
