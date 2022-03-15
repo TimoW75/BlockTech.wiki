@@ -30,3 +30,5 @@ De commands die ik gebruik voor Node:
 
 # Opmaak
 Ik heb zelf geen extra opmaak toegevoegd aan mijn Bash terminal. Ik heb dit niet gedaan omdat ik de standaard layout al erg goed vond werken voor mij. Wel heb ik het thema aangepast van mijn terminal in VSCode. Deze terminal hoort bij het VSCode color theme dat ik heb geïnstalleerd.
+
+<img width="50%" alt="Screen 3" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/terminal.png">
