@@ -2,4 +2,4 @@
 
 <img width="100%" alt="Wireflow" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/wireflow.png">
 
-<img width="50%" alt="Wireflow" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/lofiwirefram.jpg">
+<img width="100%" alt="Wireflow" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/lofwireframe.png">
