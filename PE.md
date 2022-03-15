@@ -20,7 +20,7 @@ What will happen if JavaScript is disabled? Will it degrade gracefully to HTML &
 <img width="50%" alt="textMessage" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/pe.png">
 
 
-# PE in mijn feauture
+# PE in mijn feature
 Ik heb progressive enhancement toegevoegd bij mijn formulier op de style pagina. Op deze pagina is het de bedoeling dat de gebruiker een stijl selecteerd waarin hij/zij foto's maakt. Ik heb bovenaan de pagina een stukje tekst neergezet dat zegt: "Please select one or more styles". Ik heb ervoor gezorgd dat als er 1 of meer dan 1 stijls worden geselecteerd het stukje tekst dan weg gaat. Als de gebruiker geen stijl heeft geselecteerd of de gekoze stijl weer heeft uitgezet dan komt de tekst weer op het beeld te staan. 
 Ook heb ik ervoor gezorgd dat als de gebruiker de submit knop indrukt zonder dat er een stijl is geselecteerd er dan een alert in beeld komt. In deze alert staat: "Please select a style".
 Als javascritp uitgezet zou worden dan zou mijn feauture dus nog wel werken. Het tekstje bovenaan de pagina zou altijd blijven staan en er zou geen alert komen, maar de feauture werkt nog 100%.

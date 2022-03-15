@@ -28,4 +28,4 @@
 ## Meta 
 * [Feedback]()
 * [Logboek]()
-* [Resources](https://github.com/daniquemois/sturdy-broccoli/wiki/Resources)
+* [Resources](https://github.com/TimoW75/BlockTech/wiki/Recources)

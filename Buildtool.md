@@ -32,4 +32,7 @@ Stap 4: Om ervoor te zorgen dat de scss wordt omgezet naar css moeten we een scr
 "styling": "node-sass --watch static/scss/app.scss static/css/app.css",
 ````
 
-
+Stap 5: Om vervolgens het script te runnen gebruiken we de command
+````bash
+npm run styling
+````
