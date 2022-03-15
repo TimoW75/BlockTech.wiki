@@ -1,6 +1,9 @@
 # Welkom bij Blok Tech
 Welcom in mijn wiki van mijn blok tech process. In deze wiki loop ik door mijn process heen en ik geef informatie over dingen zoals mijn text editor, command line, toegevoegde linters, templating engine, database structuur en meer. 
 
+Bekijk ook het Logoboek voor informatie per week en wat ik elke week heb gedaan!
+[Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek).
+
 
 # Inhoud
 ## Concept

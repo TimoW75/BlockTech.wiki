@@ -28,5 +28,5 @@
 
 ## Meta 
 <!-- * [Feedback]() -->
-* [Logboek]()
+* [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek).
 * [Bronnen](https://github.com/TimoW75/BlockTech/wiki/Recources)
