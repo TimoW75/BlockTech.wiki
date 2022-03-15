@@ -12,7 +12,7 @@ Ik ben begonnen met mijn app uploaden naar Heroku. Toen mijn app nog niet zo uit
 
 # De app deployen
 
-* Log op Heroku in met github
+* Log in op Heroku in met github
 * Koppel de juiste repository aan Heroku
 * Maak een Procfile aan in de root
 * Verbind de database door jouw string in te vullen in Heroku
