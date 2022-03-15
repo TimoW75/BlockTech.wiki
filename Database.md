@@ -20,7 +20,7 @@ Dan komt er een rij code naar voren. Deze code is jou connection string. Een con
 ```bash
 mongodb+srv://(username):<password>@(dbname).uqhbl.mongodb.net/(dbname)?retryWrites=true&w=majority
 ```
-Maak vervolgens in de .env file een variable genaamd `CONNECTION_STRING= (JOUW STRING)`. Vul vervolgens de goede variable in de string in.
+Maak vervolgens in de .env file een variable genaamd `CONNECTION_STRING=(JOUW STRING)`. Vul vervolgens de goede variable in de string in zoals de username, password en database naam.
 
 Stap 4:
 Om vervolgens met mongoose een connectie te maken naar de database gebruiken we dit script:
@@ -41,6 +41,8 @@ const connectDB = () => {
 
 module.exports = connectDB;
 ````
+Na het toevoegen van dit script aan de server.js moet de `connectDB();` functie nog worden uitgevoerd door deze aan te roepen.
+
 
 Stap 5:
 Om vervolgens data naar de database te versturen moeten we eerst een schema en model aanmaken. Een voorbeeld hiervan staat hieronder.

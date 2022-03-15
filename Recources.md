@@ -10,3 +10,10 @@ Gebruikte bronnen:
 * https://stackoverflow.com/questions/16882938/how-to-check-if-that-data-already-exist-in-the-database-during-update-mongoose
 * https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 * https://gist.github.com/rxaviers/7360908
+* https://www.geeksforgeeks.org/mongoose-findoneanddelete-function/
+* https://mongoosejs.com/docs/api/model.html
+* https://handlebarsjs.com/
+* https://handlebarsjs.com/guide/builtin-helpers.html#if
+* https://eslint.org/
+* https://id.heroku.com/login
+

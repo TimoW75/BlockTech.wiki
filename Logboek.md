@@ -142,6 +142,7 @@ Deze week hebben we uitleg gehad over body-pasrser en multer. We hebben een test
 
 Deze week heb ik onderzoek gedaan naar verschillende thema's en icon packs voor VSCode. Meer informatie is te vinden bij [text editor](https://github.com/TimoW75/BlockTech/wiki/TextEditor).
 Ook hebben we onderzoek gedaan naar wat een deployment service is en verschillende services bekeken. De onderzoek staat onder [deployment](https://github.com/TimoW75/BlockTech/wiki/Deployment).
+Aangezien ik tegen problemen aanliep op Heroku heb ik al mijn dev-dependencies moeten verwijderen en deze onder de dependencies neer moeten zetten.
 
 ## Back-end
 * Opdracht data versturen, update en ophalen van de database naar de templating engine.
