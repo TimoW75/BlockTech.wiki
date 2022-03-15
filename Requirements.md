@@ -1,4 +1,9 @@
 # Requirements List
+
+## Job Story 
+Waneer ik iemand zoek om foto' s mee te maken, wil ik mijn stijl kunnen aangven, zodat ik iemand krijg met dezelfde stijl.
+
+## Requirements list
 * Stijlen kunnen aangeven
 
 * Stijl kunnen filteren 
