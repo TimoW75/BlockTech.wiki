@@ -6,12 +6,12 @@ Welcom in mijn wiki van mijn blok tech process. In deze wiki loop ik door mijn p
 Bekijk ook het [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek). voor informatie per week en wat ik elke week heb gedaan!
 
 
-
 ## Concept
 * [Concept](https://github.com/TimoW75/BlockTech/wiki/Concept)
 * [Doelgroep](https://github.com/TimoW75/BlockTech/wiki/Concept)
 * [Job Stories](https://github.com/TimoW75/BlockTech/wiki/Job-Stories)
 * [Requirement List](https://github.com/TimoW75/BlockTech/wiki/Requirements)
+* [Wireflow](https://github.com/TimoW75/BlockTech/wiki/Wireframes)
 * [Interface](https://github.com/TimoW75/BlockTech/wiki/Interface)
 * [Design & Styling](https://github.com/TimoW75/BlockTech/wiki/Design)
 
