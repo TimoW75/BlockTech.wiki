@@ -1,6 +1,8 @@
 # Interface
 
-Hieronder staat een Hi-Fi prototype van mijn schermen.
+Hieronder staat een Hi-Fi prototype van mijn schermen. Ik heb de schermen zo ontworpen dat de layout een beetje lijkt op de layout van Pinterest. Veel mensen zijn bekend met pinterest en veel fotografen zetten hier ook hun foto's op. De layout is dan dus beken bij veel mensen en makkelijk te gebruiken.
+
+
 Homescreen:
 
 
