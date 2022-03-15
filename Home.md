@@ -4,6 +4,7 @@ Welcom in mijn wiki van mijn blok tech process. In deze wiki loop ik door mijn p
 
 
 Bekijk ook het [Logboek](https://github.com/TimoW75/BlockTech/wiki/Logboek). voor informatie per week en wat ik elke week heb gedaan!
+
 Bekijk het [technical documentation ](https://github.com/TimoW75/BlockTech/wiki/techdoc) document voor uitleg over de code!
 
 ## Concept
