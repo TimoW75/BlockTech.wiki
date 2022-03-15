@@ -1,6 +1,6 @@
 ## Concept
 * [Concept](https://github.com/TimoW75/BlockTech/wiki/Concept)
-* [Doelgroep](https://github.com/TimoW75/BlockTech/wiki/Concept)
+* [Doelgroep](https://github.com/TimoW75/BlockTech/wiki/Doelgroep)
 * [Job Stories](https://github.com/TimoW75/BlockTech/wiki/Job-Stories)
 * [Requirement List](https://github.com/TimoW75/BlockTech/wiki/Requirements)
 * [Wireflow](https://github.com/TimoW75/BlockTech/wiki/Wireframes)

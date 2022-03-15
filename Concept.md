@@ -7,8 +7,8 @@ eigen foto's uploaden die bij de geselecteerde stijl passen. Zo kunnen andere fo
 en met jou matchen. Op deze manier kan je samen foto's gaan maken en van elkaar leren.
 
 
-## Concurentie
-Ik ben opzoek gegaan naar bestaand digitale producten die lijken op mijn idee. Ik hebn niks gevonden wat precies overeenkomt met mijn idee, maar ik ben wel apps tegengekomen die ik zou kunnen zien als concurentie. Deze apps zijn:
+## Concurrentie
+Ik ben op zoek gegaan naar bestaand digitale producten die lijken op mijn idee. Ik hebn niks gevonden wat precies overeenkomt met mijn idee, maar ik ben wel apps tegengekomen die ik zou kunnen zien als concurentie. Deze apps zijn:
 * Pinterest
 * Instagram
 
