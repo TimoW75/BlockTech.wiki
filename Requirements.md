@@ -1,5 +1,10 @@
 # Requirements List
 * Stijlen kunnen aangeven
-* Stijl kunnen filteren bij matchen
-* Profiel pagina met jou stijl en foto's
-* Foto's gemaakt door de ander kunnen zien bij matchen
+
+* Stijl kunnen filteren 
+
+* Profiel pagina met jou gekozen stijlen
+
+* Gemaakte foto's kunnen uploaden voor meer duidelijk over de gekozen stijl
+
+* Stijl kunnen verwijderen als deze toch niet bij jou past
