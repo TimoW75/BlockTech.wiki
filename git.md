@@ -2,7 +2,7 @@
 
 # Version control
 Wat ga ik doen aan version control
-* Korte commands schrijven van wat de push ongeveer inhoud. Zoals: "Update van server.js" of "Database connectie".
+* Korte opmerkingen schrijven van wat de push ongeveer inhoud. Zoals: "Update van server.js" of "Database connectie".
 * In het nederlands scrhijven zodat de taal hetzelfde blijft
 * Code commiten via de terminal zoals in het plaatje hieronder
 <img width="100%" alt="Design" src="https://github.com/TimoW75/BlockTech/blob/main/static/images/terminalbash.png">
