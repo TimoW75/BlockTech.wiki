@@ -2,8 +2,9 @@
 * [Ideas & Concept](https://github.com/TimoW75/BlockTech/wiki/Concept)
 * [Job Stories](https://github.com/TimoW75/BlockTech/wiki/Job-Stories)
 * [Requirements](https://github.com/TimoW75/BlockTech/wiki/Requirements)
-* [Interface]()
-* [Design & Styling]()
+* [Interface](https://github.com/TimoW75/BlockTech/wiki/Interface)
+* [Design & Styling](https://github.com/TimoW75/BlockTech/wiki/Design)
+
 
 ## Configuration
 * [Version Control]()
