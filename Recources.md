@@ -16,4 +16,5 @@ Gebruikte bronnen:
 * https://handlebarsjs.com/guide/builtin-helpers.html#if
 * https://eslint.org/
 * https://id.heroku.com/login
+* https://medium.com/@ryanfinni/the-intersection-observer-api-practical-examples-7844dfa429e9
 
